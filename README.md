@@ -1,6 +1,6 @@
 # Running the Web + Backend Infrastructure for a Restaurant Business
 
-For several years I owned the entire web and backend footprint for a family-owned restaurant business doing **$3M+ in annual revenue**: the public website, online ordering, email, DNS, backups, and every piece of glue that kept them online. Real customers, real orders, real money on the line if it went down during a dinner rush.
+For several years I owned the entire web and backend footprint for a family-owned, **multi-million dollar** restaurant business: the public website, online ordering, email, DNS, backups, and every piece of glue that kept them online. Real customers, real orders, real money on the line if it went down during a dinner rush.
 
 This is a sanitized, high-level write-up of how that system was built and operated, and of the decisions and trade-offs behind it, which matter more than the parts list.
 
